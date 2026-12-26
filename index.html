@@ -173,6 +173,21 @@
     const $=(s)=>root.querySelector(s);
     const catalog=[
 {
+  "id": "null-point-claude",
+  "section": "live-playable-systems",
+  "format": "Playable Game",
+  "status": "Claude Build · v0.10.0",
+  "evidence": "Four playable sectors",
+  "kicker": "ASCII Survival Horror · FPS / Isometric",
+  "title": "NULL//POINT — Claude Build",
+  "description": "Track a military AI through four sectors of a changing installation. Scan for counterfeit walls, chain kills to build SYNC and hunt for hidden rooms.",
+  "howTo": "Choose First-person or Isometric and a difficulty, then press Start. Move with WASD, fire with Space, scan with F and interact with E. On touch, use the left stick to move and the right side to aim.",
+  "href": "https://skabkleveta-creator.github.io/skab-digital-reality-arcade/games/null-point-claude/",
+  "cover": "./assets/arcade-screenshots/null-point-claude.webp",
+  "genre": "Action",
+  "available": true
+},
+{
   "id": "null-point-chatgpt",
   "section": "live-playable-systems",
   "format": "Playable Game",
@@ -626,7 +641,7 @@
   }
 ];
     const featureIds=['neon-shinobi','blackbox-squadron','moon-trash'];
-    const order=['chrome-rebellion','null-point-chatgpt','context-strike','signalbound','breachframe','kingdom-maker','night-hunt','first-kin','swarm-attack','neon-shinobi','blackbox-squadron','moon-trash','cave-run','chaos-goblin','reclaimer-run','grill-sergeant','break-down-2-rebuild'];
+    const order=['null-point-claude','null-point-chatgpt','chrome-rebellion','context-strike','signalbound','breachframe','kingdom-maker','night-hunt','first-kin','swarm-attack','neon-shinobi','blackbox-squadron','moon-trash','cave-run','chaos-goblin','reclaimer-run','grill-sergeant','break-down-2-rebuild'];
     const games=[...catalog].sort((a,b)=>{let x=order.indexOf(a.id),y=order.indexOf(b.id);return(x<0?999:x)-(y<0?999:y)});
     const byId=new Map(games.map(g=>[g.id,g]));
     let category='All',query='',savedOnly=false,limit=8,featured=0,detailReturn=null;
