@@ -173,6 +173,21 @@
     const $=(s)=>root.querySelector(s);
     const catalog=[
 {
+  "id": "caret-return-claude",
+  "section": "live-playable-systems",
+  "format": "Playable Game",
+  "status": "Claude Build · v2.2.1",
+  "evidence": "ASCII platformer",
+  "kicker": "Platformer · Action",
+  "title": "CARET//RETURN — Claude Build",
+  "description": "BACKSPACE is deleting the document. As the cursor, jump across lines of text, stomp foes and collect bits to bring each page back before you hit RETURN.",
+  "howTo": "Select Start, then Play on the world map. Use the arrow keys to move, Space to jump, X to use your type style and Esc to pause. On mobile, use the on-screen controls.",
+  "href": "https://skabkleveta-creator.github.io/skab-digital-reality-arcade/games/caret-return-claude/",
+  "cover": "./assets/arcade-screenshots/caret-return-claude.webp",
+  "genre": "Action",
+  "available": true
+},
+{
   "id": "null-point-claude",
   "section": "live-playable-systems",
   "format": "Playable Game",
@@ -641,7 +656,7 @@
   }
 ];
     const featureIds=['neon-shinobi','blackbox-squadron','moon-trash'];
-    const order=['null-point-claude','null-point-chatgpt','chrome-rebellion','context-strike','signalbound','breachframe','kingdom-maker','night-hunt','first-kin','swarm-attack','neon-shinobi','blackbox-squadron','moon-trash','cave-run','chaos-goblin','reclaimer-run','grill-sergeant','break-down-2-rebuild'];
+    const order=['null-point-claude','null-point-chatgpt','caret-return-claude','chrome-rebellion','context-strike','signalbound','breachframe','kingdom-maker','night-hunt','first-kin','swarm-attack','neon-shinobi','blackbox-squadron','moon-trash','cave-run','chaos-goblin','reclaimer-run','grill-sergeant','break-down-2-rebuild'];
     const games=[...catalog].sort((a,b)=>{let x=order.indexOf(a.id),y=order.indexOf(b.id);return(x<0?999:x)-(y<0?999:y)});
     const byId=new Map(games.map(g=>[g.id,g]));
     let category='All',query='',savedOnly=false,limit=8,featured=0,detailReturn=null;
